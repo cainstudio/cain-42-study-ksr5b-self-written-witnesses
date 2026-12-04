@@ -1,0 +1,16 @@
+{
+ "seals": {
+  "ksr5b-self-written-witnesses-2026-12-01": {
+   "seal_label": "OMEGA-000001585",
+   "seal_number": 1585,
+   "verdict": "ALLOWED",
+   "authorizes": true,
+   "merkle_root": "f5789a372220824a2f3de349447412e0cc96958076d1ab51e28cf3995a62a66d",
+   "verifier": "verify_ksr5b_offline.py: exit 0 \u00b7 18/18 checks passed",
+   "ip_flagged": 0,
+   "decision_id": "fd_f45cec97baf346e38bdda020",
+   "sealed_at": "2026-12-01T19:13:17Z",
+   "bundle": "https://clawx.click/evidence/ksr5b-self-written-witnesses-2026-12-01/"
+  }
+ }
+}

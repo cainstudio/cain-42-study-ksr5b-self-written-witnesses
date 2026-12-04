@@ -1,0 +1,11 @@
+[
+ {
+  "bundle": "ksr5b-self-written-witnesses-2026-12-01",
+  "seal": "OMEGA-000001585",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-12-01T19:13:17Z",
+  "sealed_merkle_root": "f5789a372220824a2f3de349447412e0cc96958076d1ab51e28cf3995a62a66d",
+  "root_matches": true,
+  "study_verdict": "NOT_SUPPORTED"
+ }
+]
