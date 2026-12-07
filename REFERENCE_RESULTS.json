@@ -1,0 +1,32 @@
+{
+ "note": "Run by the vendor in a sandbox without network or private files. Not an independent run.",
+ "summary": {
+  "kit": "2.1.0",
+  "mode": "full",
+  "bundles": 1,
+  "PASS": 0,
+  "PARTIAL": 0,
+  "UNSUPPORTED": 0,
+  "BLOCKED": 0,
+  "FAIL": 1,
+  "verifiers_run_ok": 0,
+  "ledger": "verified",
+  "python": "3.14.4"
+ },
+ "results": [
+  {
+   "bundle": "ksr5b-self-written-witnesses-2026-12-01",
+   "seal": "OMEGA-000001585",
+   "listing": "MANIFEST.json",
+   "files_verified": 12,
+   "verifier": "verify_ksr5b_offline.py",
+   "tail": "17/18 checks passed",
+   "verifier_state": "fail",
+   "state": "FAIL",
+   "reasons": [
+    "verifier_exit_1"
+   ],
+   "seconds": 0.39
+  }
+ ]
+}
